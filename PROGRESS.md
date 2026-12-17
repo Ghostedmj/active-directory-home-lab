@@ -10,6 +10,7 @@
 - [x] Share department folders
 - [x] Apply Group Policy
 - [x] Join CLIENT01 and verify everything
+- [x] Record a demo video
 - [ ] Run `Build-Lab.ps1` from nothing to finished in one go
 - [ ] Test the Control Panel block, account lockout and admin password policy
 
@@ -35,6 +36,15 @@ Built DC01 and CLIENT01, created the domain, and passed all 41 checks: 24 on DC0
 - Check the result, not the success message.
 - Test permissions as an ordinary user. An administrator's view hides mistakes.
 - Most Active Directory problems lead back to DNS.
+
+## 2026-12-17: Demo video
+
+Recorded the running lab and made a captioned [demo video](media/active-directory-home-lab-demo.mp4) with original music.
+
+| Problem | Cause | Fix |
+|---|---|---|
+| VirtualBox's screen recorder saved no file | Not identified | Captured the screen as a fast series of screenshots instead |
+| Dark areas looked too dark in the first version | The encoder read full-range colours as video-range | Adjusted the levels before encoding, then measured the result |
 
 ## Next ideas
 
