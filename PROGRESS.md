@@ -44,6 +44,7 @@ Recorded the running lab and made a captioned [demo video](media/active-director
 | Problem | Cause | Fix |
 |---|---|---|
 | VirtualBox's screen recorder saved no file | Not identified | Captured the screen as a fast series of screenshots instead |
+| GitHub would not play the video from the repository folder | GitHub showed a "too big" message even at 8 MB | Uploaded it as a GitHub attachment, which gets an inline player in the README |
 | Dark areas looked too dark in the first version | The encoder read full-range colours as video-range | Adjusted the levels before encoding, then measured the result |
 
 ## Next ideas

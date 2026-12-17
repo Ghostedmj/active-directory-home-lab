@@ -14,9 +14,9 @@ flowchart LR
 
 ## Watch the demo
 
-[![Play the demo video: the S: drive on CLIENT01 showing only the IT folder](media/demo-preview.png)](media/active-directory-home-lab-demo.mp4)
+https://github.com/user-attachments/assets/8fed8f61-95a3-4372-a407-6ef37ec29a26
 
-**[Demo video](media/active-directory-home-lab-demo.mp4)** (2 min 42 s, 8 MB): each build step, then a staff member signing in and being refused access to another department's folder. If it doesn't play on the page, download it.
+Each build step, then a staff member signing in and being refused access to another department's folder (2 min 42 s, with music). If the player doesn't load, [download the video](media/active-directory-home-lab-demo.mp4) (8 MB).
 
 The video uses screen captures of the running lab, with waiting time cut, and saved output from the original build. The music is original: [New-DemoMusic.ps1](media/New-DemoMusic.ps1) generates it from scratch, with no samples or recordings.
 
