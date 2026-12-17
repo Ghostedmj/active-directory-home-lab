@@ -1,0 +1,20 @@
+# 06-dc-gpos.ps1 on DC01 - 2026-12-17 03:34 - SUCCESS
+
+--- Group Policy objects ---
+
+DisplayName                                GpoStatus UserVer ComputerVer
+-----------                                --------- ------- -----------
+Default Domain Controllers Policy AllSettingsEnabled       0           1
+Default Domain Policy             AllSettingsEnabled       0           2
+LAB - Map Department Drive        AllSettingsEnabled       1           0
+LAB - Standard User Restrictions  AllSettingsEnabled       1           0
+LAB - Workstation Security        AllSettingsEnabled       0           8
+
+
+
+--- Where they are linked ---
+OU=Users,OU=Corp                              LAB - Map Department Drive
+OU=Workstations,OU=Corp                       LAB - Workstation Security
+OU=HR,OU=Users,OU=Corp                        LAB - Standard User Restrictions
+OU=Finance,OU=Users,OU=Corp                   LAB - Standard User Restrictions
+OU=Sales,OU=Users,OU=Corp                     LAB - Standard User Restrictions

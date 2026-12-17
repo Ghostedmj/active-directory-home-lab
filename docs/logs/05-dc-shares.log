@@ -1,0 +1,37 @@
+# 05-dc-shares.ps1 on DC01 - 2026-12-17 03:33 - SUCCESS
+
+--- Share ---
+
+
+Name                  : Departments
+Path                  : C:\Shares\Departments
+FolderEnumerationMode : AccessBased
+
+
+
+
+
+AccountName                      AccessControlType AccessRight
+-----------                      ----------------- -----------
+BUILTIN\Administrators                       Allow        Full
+NT AUTHORITY\Authenticated Users             Allow      Change
+
+
+
+--- NTFS permissions ---
+C:\Shares\Departments\IT CORP\DL_IT_Share_RW:(OI)(CI)(M)
+                         BUILTIN\Administrators:(I)(OI)(CI)(F)
+                         NT AUTHORITY\SYSTEM:(I)(OI)(CI)(F)
+
+C:\Shares\Departments\HR CORP\DL_HR_Share_RW:(OI)(CI)(M)
+                         BUILTIN\Administrators:(I)(OI)(CI)(F)
+                         NT AUTHORITY\SYSTEM:(I)(OI)(CI)(F)
+
+C:\Shares\Departments\Finance CORP\DL_Finance_Share_RW:(OI)(CI)(M)
+                              BUILTIN\Administrators:(I)(OI)(CI)(F)
+                              NT AUTHORITY\SYSTEM:(I)(OI)(CI)(F)
+
+C:\Shares\Departments\Sales CORP\DL_Sales_Share_RW:(OI)(CI)(M)
+                            BUILTIN\Administrators:(I)(OI)(CI)(F)
+                            NT AUTHORITY\SYSTEM:(I)(OI)(CI)(F)
+

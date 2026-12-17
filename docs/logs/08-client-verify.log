@@ -1,0 +1,13 @@
+# 08-client-verify.ps1 on CLIENT01 - 2026-12-17 03:36 - SUCCESS
+
+[PASS]  Member of corp.internal
+[PASS]  Trust with the domain is healthy
+[PASS]  Address came from the DHCP scope
+[PASS]  DNS finds the domain controller
+[PASS]  DNS resolves internet names
+[PASS]  GPO: LLMNR is off
+[PASS]  GPO: PowerShell script block logging is on
+[PASS]  GPO: screen locks after 15 minutes
+[PASS]  GPO: firewall is on for the domain profile
+
+0 check(s) failed.

@@ -1,0 +1,79 @@
+# 04-dc-directory.ps1 on DC01 - 2026-12-17 03:33 - SUCCESS
+
+--- Organizational units ---
+OU=Corp,DC=corp,DC=internal
+OU=Admin Accounts,OU=Corp,DC=corp,DC=internal
+OU=Groups,OU=Corp,DC=corp,DC=internal
+OU=Servers,OU=Corp,DC=corp,DC=internal
+OU=Users,OU=Corp,DC=corp,DC=internal
+OU=Workstations,OU=Corp,DC=corp,DC=internal
+OU=Finance,OU=Users,OU=Corp,DC=corp,DC=internal
+OU=HR,OU=Users,OU=Corp,DC=corp,DC=internal
+OU=IT,OU=Users,OU=Corp,DC=corp,DC=internal
+OU=Sales,OU=Users,OU=Corp,DC=corp,DC=internal
+
+--- Users ---
+
+Name                 SamAccountName   Department Title                 Enabled
+----                 --------------   ---------- -----                 -------
+Daniel Reyes (Admin) adm.daniel.reyes                                     True
+Lucas Moreau         lucas.moreau     Finance    Payroll Officer          True
+Mei Tanaka           mei.tanaka       Finance    Accountant               True
+Oliver Banks         oliver.banks     Finance    Finance Manager          True
+Grace Holloway       grace.holloway   HR         HR Manager               True
+Nadia Farouk         nadia.farouk     HR         HR Assistant             True
+Tomas Lindqvist      tomas.lindqvist  HR         Recruiter                True
+Amelia Stone         amelia.stone     IT         IT Support Technician    True
+Daniel Reyes         daniel.reyes     IT         Systems Administrator    True
+Priya Nair           priya.nair       IT         Network Engineer         True
+Elena Petrova        elena.petrova    Sales      Sales Representative     True
+Hannah Whitlock      hannah.whitlock  Sales      Sales Manager            True
+Kofi Mensah          kofi.mensah      Sales      Account Executive        True
+
+
+
+--- Groups and members ---
+DL_Finance_Share_RW      DomainLocal  GG_Finance
+DL_HR_Share_RW           DomainLocal  GG_HR
+DL_IT_Share_RW           DomainLocal  GG_IT
+DL_Sales_Share_RW        DomainLocal  GG_Sales
+GG_Finance               Global       oliver.banks, mei.tanaka, lucas.moreau
+GG_HelpDesk              Global       amelia.stone
+GG_HR                    Global       grace.holloway, tomas.lindqvist, nadia.farouk
+GG_IT                    Global       amelia.stone, daniel.reyes, priya.nair
+GG_PrivilegedAdmins      Global       adm.daniel.reyes
+GG_Sales                 Global       hannah.whitlock, kofi.mensah, elena.petrova
+
+--- Password policies ---
+
+
+MinPasswordLength    : 12
+PasswordHistoryCount : 24
+MaxPasswordAge       : 90.00:00:00
+LockoutThreshold     : 5
+LockoutDuration      : 00:15:00
+
+
+
+
+
+
+Name              : PSO_PrivilegedAdmins
+Precedence        : 10
+MinPasswordLength : 16
+LockoutThreshold  : 3
+AppliesTo         : {CN=GG_PrivilegedAdmins,OU=Groups,OU=Corp,DC=corp,DC=internal}
+
+
+
+
+--- Help desk delegation on the Users OU ---
+
+IdentityReference       ActiveDirectoryRights AccessControlType
+-----------------       --------------------- -----------------
+CORP\GG_HelpDesk  ReadProperty, WriteProperty             Allow
+CORP\GG_HelpDesk  ReadProperty, WriteProperty             Allow
+CORP\GG_HelpDesk                ExtendedRight             Allow
+
+
+

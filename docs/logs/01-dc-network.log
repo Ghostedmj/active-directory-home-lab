@@ -1,0 +1,14 @@
+# 01-dc-network.ps1 on DC01 - 2026-12-17 03:27 - SUCCESS
+
+Computer name : DC01
+Windows       : Microsoft Windows Server 2022 Standard Evaluation
+
+
+InterfaceAlias : Ethernet
+IPv4           : 10.10.10.10
+Gateway        : 10.10.10.1
+DNS            : 1.1.1.1, 8.8.8.8
+
+
+
+

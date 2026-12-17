@@ -1,0 +1,16 @@
+# 07-client-join.ps1 on CLIENT01 - 2026-12-17 03:35 - SUCCESS
+
+--- Address received from DHCP ---
+IPv4 : 10.10.10.100
+DNS  : 10.10.10.10
+
+--- Finding a domain controller through DNS ---
+
+Name                               NameTarget         Port
+----                               ----------         ----
+_ldap._tcp.dc._msdcs.corp.internal dc01.corp.internal  389
+
+
+
+Joined corp.internal. A restart completes the join.
+RESTARTING

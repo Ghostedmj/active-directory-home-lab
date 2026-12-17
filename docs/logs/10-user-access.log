@@ -1,0 +1,15 @@
+# 10-user-access.ps1 on CLIENT01 - 2026-12-17 03:37 - SUCCESS
+
+Running as: corp\amelia.stone
+Folders visible in \\dc01.corp.internal\Departments: IT
+
+[PASS]  Only the IT folder is visible
+[PASS]  Can create and delete a file in IT
+[PASS]  Cannot open HR (hidden)
+[PASS]  Cannot write to HR (denied)
+[PASS]  Cannot open Finance (hidden)
+[PASS]  Cannot write to Finance (denied)
+[PASS]  Cannot open Sales (hidden)
+[PASS]  Cannot write to Sales (denied)
+
+0 check(s) failed.

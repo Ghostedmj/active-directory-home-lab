@@ -1,0 +1,23 @@
+# 02-dc-promote.ps1 on DC01 - 2026-12-17 03:29 - SUCCESS
+
+Installing the AD DS and DNS roles...
+
+
+Success       : True
+RestartNeeded : No
+ExitCode      : Success
+
+
+
+
+Creating forest corp.internal...
+
+
+Status         : Success
+Message        : You must restart this computer to complete the operation.
+                 
+RebootRequired : True
+
+
+
+

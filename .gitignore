@@ -1,0 +1,16 @@
+# Machine-specific settings
+config/lab.local.psd1
+
+# Secrets: generated outside the repo, ignored here as a second safety net
+secrets/
+*.secret
+*password*.txt
+
+# VM media and disks
+*.iso
+*.vdi
+*.vbox
+*.vbox-prev
+*.vmdk
+*.sav
+*.nvram

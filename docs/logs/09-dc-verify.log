@@ -1,0 +1,43 @@
+# 09-dc-verify.ps1 on DC01 - 2026-12-17 03:37 - SUCCESS
+
+[PASS]  Service NTDS is running
+[PASS]  Service DNS is running
+[PASS]  Service Kdc is running
+[PASS]  Service Netlogon is running
+[PASS]  Service DFSR is running
+[PASS]  Service DHCPServer is running
+[PASS]  Service W32Time is running
+[PASS]  SYSVOL and NETLOGON are shared
+[PASS]  dcdiag Connectivity
+[PASS]  dcdiag Advertising
+[PASS]  dcdiag SysVolCheck
+[PASS]  dcdiag Services
+[PASS]  dcdiag NetLogons
+[PASS]  dcdiag FsmoCheck
+[PASS]  dcdiag KnowsOfRoleHolders
+[PASS]  dcdiag MachineAccount
+[PASS]  All 12 staff accounts exist and are enabled
+[PASS]  CLIENT01 is in the Workstations OU
+[PASS]  CLIENT01 holds a DHCP lease
+[PASS]  Admins get the 16-character password policy
+[PASS]  amelia.stone can open the IT folder
+[PASS]  amelia.stone cannot open the HR folder
+[PASS]  Help desk can force a password change (delegated)
+[PASS]  Help desk cannot edit other attributes
+
+--- FSMO roles ---
+Schema master               DC01.corp.internal
+Domain naming master        DC01.corp.internal
+PDC                         DC01.corp.internal
+RID pool manager            DC01.corp.internal
+Infrastructure master       DC01.corp.internal
+
+--- DHCP leases ---
+
+IPAddress    HostName               AddressState
+---------    --------               ------------
+10.10.10.100 CLIENT01.corp.internal Active      
+
+
+
+0 check(s) failed.
